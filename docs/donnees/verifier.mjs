@@ -13,8 +13,8 @@ function lire(nom) {
 const erreurs = []
 const verifier = (ok, message) => ok || erreurs.push(message)
 
-const [fournisseurs, articles, appels, criteres, lots, offres] =
-  ['fournisseurs', 'articles', 'appels_offres', 'criteres', 'lots', 'offres'].map(lire)
+const [fournisseurs, articles, appels, criteres, lots, offres, prix, documents] =
+  ['fournisseurs', 'articles', 'appels_offres', 'criteres', 'lots', 'offres', 'prix', 'documents'].map(lire)
 
 const parId = (liste) => new Map(liste.map((x) => [x.id, x]))
 const F = parId(fournisseurs)
@@ -22,7 +22,7 @@ const A = parId(articles)
 
 verifier(F.size >= 10 && F.size === fournisseurs.length, 'il faut au moins 10 fournisseurs, sans doublon')
 verifier(A.size >= 30 && A.size === articles.length, 'il faut au moins 30 références, sans doublon')
-verifier(appels.length >= 2, "il faut au moins 2 appels d'offres")
+verifier(appels.filter((ao) => ao.statut === 'attribué').length >= 2, "il faut au moins 2 appels d'offres terminés")
 
 for (const f of fournisseurs) verifier(Number(f.delai_paiement_jours) <= 60, `${f.id} : délai de paiement au-dessus de 60 jours`)
 for (const a of articles) {
@@ -33,6 +33,13 @@ for (const l of lots) {
   verifier(A.get(l.article_id)?.volume_annuel === l.volume_estime, `${l.lot_id} ${l.article_id} : volume différent du volume annuel`)
   verifier(A.get(l.article_id)?.prix_actuel_ht === l.prix_reference_ht, `${l.lot_id} ${l.article_id} : prix de référence différent`)
 }
+
+for (const a of articles) {
+  const catalogue = prix.filter((p) => p.article_id === a.id && p.type === 'catalogue').sort((x, y) => x.date_effet.localeCompare(y.date_effet))
+  verifier(catalogue.at(-1)?.prix_ht === a.prix_actuel_ht, `${a.id} : le dernier prix catalogue n'est pas le prix actuel`)
+}
+for (const p of prix) verifier(A.has(p.article_id) && F.has(p.fournisseur_id), `prix ${p.article_id} : article ou fournisseur inconnu`)
+for (const d of documents) verifier(F.has(d.fournisseur_id) && d.date_emission < d.date_expiration, `${d.id} : fournisseur inconnu ou dates inversées`)
 
 for (const ao of appels) {
   const poids = Object.fromEntries(criteres.filter((c) => c.appel_offres_id === ao.id).map((c) => [c.critere, Number(c.poids)]))
@@ -75,7 +82,7 @@ for (const ao of appels) {
   console.log(`\n${ao.titre}. Montant aux prix actuels : ${Math.round(reference)} € HT`)
   console.table(notes)
   console.log(`Économie avec le premier : ${Math.round(economie)} € HT, soit ${((economie / reference) * 100).toFixed(1)} %`)
-  verifier(notes[0].id === ao.fournisseur_retenu_id, `${ao.id} : le retenu (${ao.fournisseur_retenu_id}) n'est pas le mieux noté (${notes[0].id})`)
+  if (ao.statut === 'attribué') verifier(notes[0].id === ao.fournisseur_retenu_id, `${ao.id} : le retenu (${ao.fournisseur_retenu_id}) n'est pas le mieux noté (${notes[0].id})`)
 }
 
 if (erreurs.length) {

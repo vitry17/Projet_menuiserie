@@ -7,3 +7,7 @@ ao_002,prix,45
 ao_002,delai_livraison,25
 ao_002,delai_paiement,15
 ao_002,minimum_commande,15
+ao_003,prix,55
+ao_003,delai_livraison,20
+ao_003,delai_paiement,10
+ao_003,minimum_commande,15

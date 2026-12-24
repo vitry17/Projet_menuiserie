@@ -1,0 +1,14 @@
+id,fournisseur_id,type,date_emission,date_expiration
+doc_001,fou_001,kbis,2026-10-02,2027-01-02
+doc_002,fou_001,urssaf,2026-10-05,2027-04-05
+doc_003,fou_001,assurance,2026-01-10,2027-01-10
+doc_004,fou_001,formaldehyde,2026-09-01,2027-09-01
+doc_005,fou_003,kbis,2026-10-20,2027-01-20
+doc_006,fou_003,urssaf,2026-06-15,2026-12-15
+doc_007,fou_003,assurance,2026-07-01,2027-07-01
+doc_008,fou_005,kbis,2026-12-01,2027-03-01
+doc_009,fou_005,assurance,2026-03-15,2027-03-15
+doc_010,fou_010,urssaf,2026-11-12,2027-05-12
+doc_011,fou_009,kbis,2026-11-04,2027-02-04
+doc_012,fou_009,urssaf,2026-11-04,2027-05-04
+doc_013,fou_009,assurance,2026-04-01,2027-04-01

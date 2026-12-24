@@ -6,10 +6,12 @@ Tout est fictif. Les entreprises n'existent pas, leurs SIREN commencent par 0000
 |---|---|
 | `fournisseurs.csv` | 10 fournisseurs, avec leur statut (identifié, consulté, retenu, écarté) |
 | `articles.csv` | 30 références dans 7 catégories, avec le prix payé aujourd'hui et le volume annuel |
-| `appels_offres.csv` | 2 appels d'offres attribués, panneaux et quincaillerie |
+| `appels_offres.csv` | 2 appels d'offres attribués, panneaux et quincaillerie, et 1 en cours, visserie |
 | `criteres.csv` | le poids de chaque critère de choix, total de 100 par appel d'offres |
 | `lots.csv` | les références demandées dans chaque lot et leur volume |
 | `offres.csv` | les prix proposés, au tour 1 puis au tour 2 après négociation |
+| `prix.csv` | les prix catalogue de chaque référence depuis 2024 et les tarifs négociés |
+| `documents.csv` | Kbis, attestations Urssaf, assurances, avec leur date d'expiration |
 
 Les 30 références représentent environ 241 000 € d'achats par an sur les 380 000 € de Boisvelle. Les prix, les volumes et les poids des critères sont des hypothèses, à confirmer en entretien.
 
