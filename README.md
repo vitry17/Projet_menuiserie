@@ -33,7 +33,15 @@ Phase de cadrage. Le développement des fonctionnalités démarre après le Go d
 2. Copier `.env.example`, renommer la copie `.env` et remplir les valeurs.
 3. Ne jamais envoyer `.env` sur GitHub ni dans une discussion.
 
-Les commandes pour lancer le portail seront ajoutées quand `web/` existera.
+Pour lancer le portail, avec Node 22 ou plus :
+
+```sh
+cd web
+npm install
+npm run dev
+```
+
+`npm test` lance les tests. Le portail tourne pour l'instant avec les données fictives de `docs/donnees`.
 
 ## Les branches
 
@@ -41,25 +49,31 @@ Les commandes pour lancer le portail seront ajoutées quand `web/` existera.
 |---|---|
 | `main` | version stable, celle qu'on rend |
 | `staging` | version à tester avant de passer dans `main` |
-| `dev` | travail en cours, base de toutes les branches de fonctionnalité |
+| `dev` | travail en cours |
+| `feature/...` | une seule fonctionnalité, créée pour `dev` et fusionnée dans `dev` |
 
-Le code avance dans ce sens : `feat/...` → `dev` → `staging` → `main`.
+Le code avance dans ce sens : `feature/...` → `dev` → `staging` → `main`.
 
-| Branche | Contenu | Quand |
-|---|---|---|
-| `docs/jeu-de-donnees` | fournisseurs, références et appels d'offres fictifs | cadrage |
-| `chore/mock-api` | fausse API de l'équipe Tech Lead | cadrage |
-| `feat/veille-n8n` | veille automatisée | cadrage |
-| `feat/b1-fournisseurs` | fournisseurs, références, besoins d'achat | après le Go |
-| `feat/b2-appels-offres` | consultations, réponses, grille comparative | après le Go |
-| `feat/b3-negociation` | tours de négociation, simulation, attribution | après le Go |
-| `feat/b4-contrats` | contrats, signature, échéances, documents | après le Go |
-| `feat/b5-api-tarifs` | tarifs négociés exposés par API | après le Go |
-| `feat/b6-roles-pilotage` | rôles et droits, tableau de bord, landing page | après le Go |
+Les numéros sont ceux du tableau de faisabilité des Tech Lead (J2, partie 2).
+
+| Branche | Fonctionnalité | Avis des Tech Lead | A besoin de |
+|---|---|---|---|
+| `docs/jeu-de-donnees` | données fictives | | |
+| `chore/mock-api` | fausse API des Tech Lead | | |
+| `feature/portail-base` | menu, style et lecture des données | | `docs/jeu-de-donnees` |
+| `feature/referentiel-fournisseurs` | n° 1, référentiel fournisseurs | sous conditions | `feature/portail-base` |
+| `feature/historique-prix` | n° 3, historique des prix | faisable | `feature/portail-base` |
+| `feature/indices-insee` | n° 4, prix du marché | sous conditions | `feature/portail-base` |
+| `feature/appels-offres` | n° 6, appels d'offres et notation | sous conditions | `feature/portail-base` |
+| `feature/negociation` | n° 7, négociation et attribution | faisable | `feature/appels-offres` |
+| `feature/relances-documents` | n° 9, relances documentaires | faisable | `feature/portail-base` |
+| `feature/echanges-tech-lead` | webhooks avec les Tech Lead | | `chore/mock-api` |
+
+On fusionne dans cet ordre. Chaque fonctionnalité du portail a son propre dossier dans `web/src/fonctionnalites/`, donc deux branches ne modifient pas les mêmes fichiers.
 
 ## Travailler à deux
 
-- Une branche par fonctionnalité, créée depuis `dev`.
+- Une branche par fonctionnalité, et une seule fonctionnalité par branche.
 - On ouvre une pull request vers `dev` et l'autre relit avant de fusionner.
 - Avant de reprendre une branche, on récupère les nouveautés avec `git pull origin dev`.
 - Chacun commite avec son propre compte GitHub.

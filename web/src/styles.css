@@ -1,0 +1,78 @@
+:root {
+  --encre: #17231f;
+  --doux: #52625b;
+  --fond: #f3f6f4;
+  --carte: #fff;
+  --trait: #cfd9d3;
+  --accent: #0c5a4a;
+  --bon: #0b5f3a;
+  --attention: #7a4a00;
+  --alerte: #a3231b;
+  font: 16px/1.5 system-ui, sans-serif;
+  color: var(--encre);
+  background: var(--fond);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+main:focus { outline: none; }
+
+header { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 2rem; padding: .75rem 1.25rem; background: var(--encre); }
+.marque { color: #fff; font-size: 1.25rem; font-weight: 700; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem; }
+nav a { padding: .5rem .75rem; color: #dfe8e3; text-decoration: none; border-bottom: 3px solid transparent; }
+nav a:hover { color: #fff; }
+nav a[aria-current] { color: #fff; border-color: #7fd1b9; }
+header :focus-visible { outline-color: #7fd1b9; }
+.bandeau { padding: .5rem 1.25rem; font-size: .9rem; color: var(--doux); border-bottom: 1px solid var(--trait); }
+.evitement { position: absolute; left: -999px; }
+.evitement:focus { left: 1rem; top: .5rem; z-index: 1; }
+
+/* Sur téléphone, le menu tient sur une ligne et défile sur le côté. */
+@media (max-width: 40rem) {
+  nav { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; }
+  nav a { white-space: nowrap; }
+}
+
+main { max-width: 70rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+h1 { margin: 0 0 .5rem; font-size: 1.75rem; line-height: 1.2; text-wrap: balance; }
+h2 { margin: 2.5rem 0 .75rem; font-size: 1.25rem; }
+p { max-width: 65ch; }
+small { color: var(--doux); font-size: .875rem; }
+
+.defile { overflow-x: auto; margin: 1rem 0; background: var(--carte); border: 1px solid var(--trait); border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { padding: .75rem 1rem; text-align: left; font-weight: 600; }
+th, td { padding: .6rem 1rem; text-align: left; vertical-align: top; border-top: 1px solid var(--trait); }
+thead th { font-size: .875rem; color: var(--doux); vertical-align: bottom; }
+tbody th { font-weight: 600; }
+.nombre { text-align: right; white-space: nowrap; }
+
+.etiquette { display: inline-block; padding: .1rem .6rem; border: 1px solid currentColor; border-radius: 99px; font-size: .875rem; white-space: nowrap; color: var(--doux); }
+.etiquette.bon { color: var(--bon); }
+.etiquette.attention { color: var(--attention); }
+.etiquette.alerte { color: var(--alerte); }
+
+.entrees { list-style: none; margin: 1.5rem 0; padding: 0; border-top: 1px solid var(--trait); }
+.entrees li { padding: 1rem 0; border-bottom: 1px solid var(--trait); }
+.entrees a { font-size: 1.125rem; font-weight: 600; }
+.entrees p { margin: .25rem 0 0; }
+
+form, fieldset { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); align-items: start; }
+form { padding: 1.25rem; background: var(--carte); border: 1px solid var(--trait); border-radius: 6px; }
+fieldset { grid-column: 1 / -1; margin: 0; padding: 1rem; border: 1px solid var(--trait); border-radius: 6px; min-width: 0; }
+legend { padding: 0 .5rem; font-weight: 600; }
+form > p, form > .large, form > button, fieldset > p { grid-column: 1 / -1; margin: 0; }
+form > button { justify-self: start; }
+.champ { display: grid; gap: .25rem; min-width: 0; }
+.champ label { font-weight: 600; }
+.filtres { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1.25rem 0 0; }
+input, select, textarea { width: 100%; min-height: 2.75rem; padding: .5rem .65rem; font: inherit; color: inherit; background: #fff; border: 1px solid #75857d; border-radius: 4px; }
+input[type='checkbox'] { width: 1.25rem; min-height: 1.25rem; accent-color: var(--accent); }
+button { min-height: 2.75rem; padding: .5rem 1.1rem; font: inherit; font-weight: 600; color: #fff; background: var(--accent); border: 1px solid var(--accent); border-radius: 4px; cursor: pointer; }
+button:hover { background: #094639; }
+button.second { color: var(--accent); background: transparent; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.erreur { color: var(--alerte); font-weight: 600; }
+.info { color: var(--bon); font-weight: 600; }
