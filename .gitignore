@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dépendances et build
+node_modules/
+dist/
+build/
+.vite/
+*.log
+
+# Supabase en local
+supabase/.branches/
+supabase/.temp/
+
+# Éditeur et système
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
