@@ -1,0 +1,31 @@
+id,reference,libelle,famille,unite,fournisseur_id,prix_actuel_ht,devise,volume_annuel
+art_001,CP-10-PEUP,Contreplaqué peuplier 10 mm,panneaux,panneau,fou_001,31.50,EUR,265
+art_002,CP-15-OKOU,Contreplaqué okoumé 15 mm,panneaux,panneau,fou_001,58.90,EUR,171
+art_003,MEL-19-BLC,Mélaminé blanc 19 mm,panneaux,panneau,fou_001,42.80,EUR,533
+art_004,MEL-19-CHN,Mélaminé décor chêne 19 mm,panneaux,panneau,fou_001,54.60,EUR,215
+art_005,AGG-19-PLQ,Aggloméré plaqué chêne 19 mm,panneaux,panneau,fou_009,78.40,EUR,107
+art_006,CHE-27-AVV,Chêne avivé 27 mm,bois_massif,m2,fou_002,64.00,EUR,233
+art_007,CHE-41-AVV,Chêne avivé 41 mm,bois_massif,m2,fou_002,97.50,EUR,95
+art_008,HET-27-AVV,Hêtre avivé 27 mm,bois_massif,m2,fou_002,41.20,EUR,141
+art_009,SAP-45-RAB,Sapin raboté 45 x 95 mm,bois_massif,ml,fou_002,4.35,EUR,1607
+art_010,CHA-110-INV,Charnière invisible 110 degrés,quincaillerie,piece,fou_003,2.95,EUR,1936
+art_011,COU-500-TOT,Coulisse sortie totale 500 mm,quincaillerie,paire,fou_003,23.40,EUR,462
+art_012,POI-160-INX,Poignée barre inox 160 mm,quincaillerie,piece,fou_003,5.80,EUR,830
+art_013,SER-CYL-40,Serrure à cylindre 40 mm,quincaillerie,piece,fou_010,18.90,EUR,146
+art_014,PIE-100-REG,Pied réglable 100 mm,quincaillerie,piece,fou_010,1.15,EUR,1483
+art_015,COL-VIN-D3,Colle vinylique D3 5 kg,colles_finitions,seau,fou_004,32.70,EUR,59
+art_016,COL-PU-310,Colle polyuréthane 310 ml,colles_finitions,cartouche,fou_004,8.90,EUR,165
+art_017,VER-MAT-5L,Vernis mat aqueux 5 l,colles_finitions,bidon,fou_004,71.30,EUR,72
+art_018,MDF-18-STD,Panneau MDF 18 mm,panneaux,panneau,fou_001,27.20,EUR,1214
+art_019,HUI-DUR-2L,"Huile dure 2,5 l",colles_finitions,bidon,fou_004,64.80,EUR,34
+art_020,VIS-4-40,"Vis agglo 4 x 40 mm, boîte de 500",visserie_fixations,boite,fou_005,14.60,EUR,133
+art_021,VIS-5-70,"Vis agglo 5 x 70 mm, boîte de 200",visserie_fixations,boite,fou_005,13.20,EUR,97
+art_022,CHV-8-80,"Cheville nylon 8 mm, boîte de 100",visserie_fixations,boite,fou_005,9.40,EUR,70
+art_023,EQU-60-ACI,Équerre acier 60 mm,visserie_fixations,piece,fou_005,0.85,EUR,1085
+art_024,TOU-08-40,"Tourillon hêtre 8 x 40 mm, sac de 1 000",visserie_fixations,sac,fou_005,21.50,EUR,24
+art_025,FEN-OB-120,Fenêtre alu oscillo-battante 120 x 135 cm,menuiseries_exterieures,piece,fou_006,486.00,EUR,58
+art_026,POR-FEN-215,Porte-fenêtre alu 215 x 140 cm,menuiseries_exterieures,piece,fou_006,892.00,EUR,23
+art_027,BAI-COU-240,Baie coulissante alu 240 x 215 cm,menuiseries_exterieures,piece,fou_006,1380.00,EUR,11
+art_028,DIS-150-G80,"Disque abrasif 150 mm grain 80, boîte de 50",abrasifs,boite,fou_007,24.90,EUR,73
+art_029,DIS-150-G180,"Disque abrasif 150 mm grain 180, boîte de 50",abrasifs,boite,fou_007,24.90,EUR,59
+art_030,BAN-CAL-120,Bande calibreuse grain 120,abrasifs,piece,fou_007,38.50,EUR,22

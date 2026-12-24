@@ -1,0 +1,3 @@
+id,titre,famille,date_ouverture,date_limite,statut,fournisseur_retenu_id,exigences
+ao_001,Panneaux pour agencement 2027,panneaux,2026-11-09,2026-11-20,attribué,fou_001,"Attestation formaldéhyde, livraison à l'atelier, attestation Urssaf, prix fermes 6 mois"
+ao_002,Quincaillerie d'agencement 2027,quincaillerie,2026-10-12,2026-10-23,attribué,fou_003,"Livraison à l'atelier, reprise des invendus sous 30 jours, attestation Urssaf"

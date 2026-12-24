@@ -1,0 +1,11 @@
+lot_id,appel_offres_id,lot,article_id,volume_estime,prix_reference_ht
+lot_001,ao_001,Panneaux MDF et contreplaqué,art_018,1214,27.20
+lot_001,ao_001,Panneaux MDF et contreplaqué,art_001,265,31.50
+lot_001,ao_001,Panneaux MDF et contreplaqué,art_002,171,58.90
+lot_002,ao_001,Panneaux mélaminés,art_003,533,42.80
+lot_002,ao_001,Panneaux mélaminés,art_004,215,54.60
+lot_003,ao_002,Charnières et coulisses,art_010,1936,2.95
+lot_003,ao_002,Charnières et coulisses,art_011,462,23.40
+lot_004,ao_002,"Poignées, serrures et pieds",art_012,830,5.80
+lot_004,ao_002,"Poignées, serrures et pieds",art_013,146,18.90
+lot_004,ao_002,"Poignées, serrures et pieds",art_014,1483,1.15

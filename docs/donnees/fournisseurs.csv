@@ -1,0 +1,11 @@
+id,raison_sociale,siren,categorie,statut,ville,code_postal,email,telephone,delai_livraison_jours,frequence_livraison,delai_paiement_jours,actif
+fou_001,Panneaux du Canal,000001172,panneaux,retenu,Pantin,93500,commercial@panneaux-du-canal.example,01 99 00 10 01,5,hebdomadaire,30,true
+fou_002,Scierie des Trois Chênes,000002170,bois_massif,consulté,Orléans,45000,commercial@scierie-des-trois-chenes.example,01 99 00 10 02,10,bimensuelle,45,true
+fou_003,Quincaillerie Marceau Pro,000003178,quincaillerie,retenu,Montreuil,93100,commercial@quincaillerie-marceau-pro.example,01 99 00 10 03,3,hebdomadaire,30,true
+fou_004,Vernis et Colles d'Île-de-France,000004176,colles_finitions,identifié,Gennevilliers,92230,commercial@vernis-et-colles-d-ile-de-france.example,01 99 00 10 04,4,mensuelle,30,true
+fou_005,Fixations Rivoire,000005173,visserie_fixations,consulté,Bobigny,93000,commercial@fixations-rivoire.example,01 99 00 10 05,2,hebdomadaire,30,true
+fou_006,Menuiseries Alu Loiret,000006171,menuiseries_exterieures,identifié,Montargis,45200,commercial@menuiseries-alu-loiret.example,01 99 00 10 06,20,mensuelle,45,true
+fou_007,Abrasifs Delorme,000007179,abrasifs,identifié,Noisy-le-Sec,93130,commercial@abrasifs-delorme.example,01 99 00 10 07,3,mensuelle,30,true
+fou_008,Comptoir Bois Normand,000008177,panneaux,écarté,Rouen,76000,commercial@comptoir-bois-normand.example,01 99 00 10 08,7,hebdomadaire,60,false
+fou_009,Bois et Dérivés Service,000009175,panneaux,consulté,Aubervilliers,93300,commercial@bois-et-derives-service.example,01 99 00 10 09,4,hebdomadaire,30,true
+fou_010,Ferrures Atlantique,000010173,quincaillerie,consulté,Nantes,44000,commercial@ferrures-atlantique.example,01 99 00 10 10,6,bimensuelle,45,true
