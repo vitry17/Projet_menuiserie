@@ -49,6 +49,7 @@ Le code avance dans ce sens : `feat/...` → `dev` → `staging` → `main`.
 |---|---|---|
 | `docs/jeu-de-donnees` | fournisseurs, références et appels d'offres fictifs | cadrage |
 | `chore/mock-api` | fausse API de l'équipe Tech Lead | cadrage |
+| `feat/echanges-tech-lead` | webhooks et mock du référentiel, d'après l'ADR-003 des Tech Lead | à relire avant le Go |
 | `feat/veille-n8n` | veille automatisée | cadrage |
 | `feat/b1-fournisseurs` | fournisseurs, références, besoins d'achat | après le Go |
 | `feat/b2-appels-offres` | consultations, réponses, grille comparative | après le Go |

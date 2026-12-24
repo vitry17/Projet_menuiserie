@@ -5,6 +5,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "start": "node server.mjs",
+    "referentiel": "node referentiel.mjs",
     "test": "node --test"
   }
 }

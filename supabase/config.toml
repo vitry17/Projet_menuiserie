@@ -1,0 +1,9 @@
+project_id = "mortaiz"
+
+# Ces deux fonctions ne sont pas appelées par un utilisateur connecté.
+# La première vérifie la signature du message, la seconde la clé secrète du projet.
+[functions.recevoir-evenement]
+verify_jwt = false
+
+[functions.envoyer-evenements]
+verify_jwt = false

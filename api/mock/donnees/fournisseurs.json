@@ -1,0 +1,10 @@
+[
+  {"id": "fou_001", "raison_sociale": "Panneaux du Canal", "siren": "000001172", "delai_livraison_jours": 5, "frequence_livraison": "hebdomadaire", "actif": true, "modifie_le": "2026-12-01T09:00:00Z"},
+  {"id": "fou_002", "raison_sociale": "Scierie des Trois Chênes", "siren": "000002170", "delai_livraison_jours": 10, "frequence_livraison": "bimensuelle", "actif": true, "modifie_le": "2026-12-01T09:00:00Z"},
+  {"id": "fou_003", "raison_sociale": "Quincaillerie Marceau Pro", "siren": "000003178", "delai_livraison_jours": 3, "frequence_livraison": "hebdomadaire", "actif": true, "modifie_le": "2026-12-01T09:00:00Z"},
+  {"id": "fou_004", "raison_sociale": "Vernis et Colles d'Île-de-France", "siren": "000004176", "delai_livraison_jours": 4, "frequence_livraison": "mensuelle", "actif": true, "modifie_le": "2026-12-01T09:00:00Z"},
+  {"id": "fou_005", "raison_sociale": "Fixations Rivoire", "siren": "000005173", "delai_livraison_jours": 2, "frequence_livraison": "hebdomadaire", "actif": true, "modifie_le": "2026-12-01T09:00:00Z"},
+  {"id": "fou_006", "raison_sociale": "Menuiseries Alu Loiret", "siren": "000006171", "delai_livraison_jours": 20, "frequence_livraison": "mensuelle", "actif": true, "modifie_le": "2026-12-01T09:00:00Z"},
+  {"id": "fou_007", "raison_sociale": "Abrasifs Delorme", "siren": "000007179", "delai_livraison_jours": 3, "frequence_livraison": "mensuelle", "actif": true, "modifie_le": "2026-12-01T09:00:00Z"},
+  {"id": "fou_009", "raison_sociale": "Bois et Dérivés Service", "siren": "000009175", "delai_livraison_jours": 4, "frequence_livraison": "hebdomadaire", "actif": true, "modifie_le": "2026-12-01T09:00:00Z"}
+]
